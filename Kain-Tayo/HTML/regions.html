@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">	
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Regions | Kain Tayo</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Raleway:300,400,500,700" rel="stylesheet" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="../CSS/css-cookbook.css" />
+</head>
+
+<body>
+
+	<!-- Header -->
+	<header id="header">
+	  <div class="logo">
+		<img src="../Images/logo.png" alt="Logo">
+		<span>Kain Tayo</span>
+	  </div>
+	  
+	  <!-- Hamburger Menu Button -->
+	  <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+	    <span></span>
+	    <span></span>
+	    <span></span>
+	  </button>
+	  
+	  <nav id="navbar">
+		<ul>
+		  <li><a href="home.html">Home</a></li>
+		  <li><a href="regions.html" class="active">Regions</a></li>
+		  <li><a href="favorites.html">Favorites</a></li>
+		  <li><a href="about.html">About</a></li>
+		</ul>
+	  </nav>
+	</header>
+
+  <!-- Regions Section -->
+  <section id="regions" class="regions-section fade-in">
+    <div class="regions-container">
+      <h1>Explore by Region</h1>
+      <p class="subtitle">Discover the diverse flavors from across the Philippines</p>
+      
+      <!-- Region Filter Buttons -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-region="all">All Dishes</button>
+        <button class="filter-btn" data-region="luzon">Luzon</button>
+        <button class="filter-btn" data-region="visayas">Visayas</button>
+        <button class="filter-btn" data-region="mindanao">Mindanao</button>
+      </div>
+
+      <!-- Dishes Grid -->
+      <div class="dish-gallery regions-grid" id="dishGrid">
+        
+        <!-- Luzon Dishes -->
+        <a href="recipe.html?dish=adobo" class="card-link" data-region="luzon">
+          <div class="card">
+            <img src="../Images/adobo.jpg" alt="Chicken Adobo" />
+            <h3>Chicken Adobo</h3>
+            <p>A classic Filipino dish with soy sauce, vinegar, and garlic marinade.</p>
+            <span class="region-tag">Luzon</span>
+          </div>
+        </a>
+
+        <a href="recipe.html?dish=sinigang" class="card-link" data-region="luzon">
+          <div class="card">
+            <img src="../Images/sinigang.jpg" alt="Sinigang na Baboy" />
+            <h3>Sinigang na Baboy</h3>
+            <p>Sour tamarind soup with pork and fresh vegetables.</p>
+            <span class="region-tag">Luzon</span>
+          </div>
+        </a>
+
+        <a href="recipe.html?dish=kare-kare" class="card-link" data-region="luzon">
+          <div class="card">
+            <img src="../Images/kare-kare.jpg" alt="Kare-Kare" />
+            <h3>Kare-Kare</h3>
+            <p>Rich peanut stew with oxtail and vegetables, served with bagoong.</p>
+            <span class="region-tag">Luzon</span>
+          </div>
+        </a>
+
+        <a href="recipe.html?dish=bulalo" class="card-link" data-region="luzon">
+          <div class="card">
+            <img src="../Images/bulalo.jpg" alt="Bulalo" />
+            <h3>Bulalo</h3>
+            <p>Hearty beef shank soup with corn and vegetables in a clear broth.</p>
+            <span class="region-tag">Luzon</span>
+          </div>
+        </a>
+
+        <!-- Visayas Dishes -->
+        <a href="recipe.html?dish=lechon" class="card-link" data-region="visayas">
+          <div class="card">
+            <img src="../Images/lechon.jpg" alt="Lechon" />
+            <h3>Lechon</h3>
+            <p>Crispy roasted pig, a centerpiece at Filipino celebrations.</p>
+            <span class="region-tag">Visayas</span>
+          </div>
+        </a>
+
+        <a href="recipe.html?dish=pancit" class="card-link" data-region="visayas">
+          <div class="card">
+            <img src="../Images/pancit.jpg" alt="Pancit Canton" />
+            <h3>Pancit Canton</h3>
+            <p>Stir-fried noodles with vegetables, meat, and savory sauce.</p>
+            <span class="region-tag">Visayas</span>
+          </div>
+        </a>
+
+        <a href="recipe.html?dish=inasal" class="card-link" data-region="visayas">
+          <div class="card">
+            <img src="../Images/inasal.jpg" alt="Chicken Inasal" />
+            <h3>Chicken Inasal</h3>
+            <p>Grilled chicken marinated in citrus, vinegar, and annatto.</p>
+            <span class="region-tag">Visayas</span>
+          </div>
+        </a>
+
+        <a href="recipe.html?dish=binignit" class="card-link" data-region="visayas">
+          <div class="card">
+            <img src="../Images/binignit.jpg" alt="Binignit" />
+            <h3>Binignit</h3>
+            <p>Sweet coconut milk stew with root crops and tapioca pearls.</p>
+            <span class="region-tag">Visayas</span>
+          </div>
+        </a>
+
+        <!-- Mindanao Dishes -->
+        <a href="recipe.html?dish=lumpia" class="card-link" data-region="mindanao">
+          <div class="card">
+            <img src="../Images/lumpia.jpg" alt="Lumpia Shanghai" />
+            <h3>Lumpia Shanghai</h3>
+            <p>Crispy golden spring rolls filled with seasoned meat and vegetables.</p>
+            <span class="region-tag">Mindanao</span>
+          </div>
+        </a>
+
+        <a href="recipe.html?dish=tiyula-itum" class="card-link" data-region="mindanao">
+          <div class="card">
+            <img src="../Images/tiyula-itum.jpg" alt="Tiyula Itum" />
+            <h3>Tiyula Itum</h3>
+            <p>Black beef soup with burnt coconut and aromatic spices.</p>
+            <span class="region-tag">Mindanao</span>
+          </div>
+        </a>
+
+        <a href="recipe.html?dish=pianggang" class="card-link" data-region="mindanao">
+          <div class="card">
+            <img src="../Images/pianggang.jpg" alt="Pianggang Manok" />
+            <h3>Pianggang Manok</h3>
+            <p>Grilled chicken in charred coconut and spicy turmeric sauce.</p>
+            <span class="region-tag">Mindanao</span>
+          </div>
+        </a>
+
+        <a href="recipe.html?dish=sinuglaw" class="card-link" data-region="mindanao">
+          <div class="card">
+            <img src="../Images/sinuglaw.jpg" alt="Sinuglaw" />
+            <h3>Sinuglaw</h3>
+            <p>Fresh tuna ceviche mixed with grilled pork belly.</p>
+            <span class="region-tag">Mindanao</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    &copy; 2026 Kain Tayo. All Rights Reserved.
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- External JavaScript -->
+  <script src="../JavaScript/javascript-regions.js"></script>
+</body>
+
+</html>

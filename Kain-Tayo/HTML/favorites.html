@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">	
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Favorites | Kain Tayo</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Raleway:300,400,500,700" rel="stylesheet" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="../CSS/css-cookbook.css" />
+</head>
+
+<body>
+
+	<!-- Header -->
+	<header id="header">
+	  <div class="logo">
+		<img src="../Images/logo.png" alt="Logo">
+		<span>Kain Tayo</span>
+	  </div>
+	  
+	  <!-- Hamburger Menu Button -->
+	  <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+	    <span></span>
+	    <span></span>
+	    <span></span>
+	  </button>
+	  
+	  <nav id="navbar">
+		<ul>
+		  <li><a href="home.html">Home</a></li>
+		  <li><a href="regions.html">Regions</a></li>
+		  <li><a href="favorites.html" class="active">Favorites</a></li>
+		  <li><a href="about.html">About</a></li>
+		</ul>
+	  </nav>
+	</header>
+
+  <!-- Favorites Section -->
+  <section id="favorites" class="favorites-section fade-in">
+    <div class="favorites-container">
+      <h1>My Favorite Recipes</h1>
+      <p class="subtitle">Your personally curated collection of Filipino dishes</p>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="empty-state">
+        <i class="bi bi-star"></i>
+        <h3>No favorites yet!</h3>
+        <p>Start exploring recipes and add your favorites by clicking the star button.</p>
+        <a href="regions.html" class="explore-btn">Explore Recipes</a>
+      </div>
+
+      <!-- Favorites Grid -->
+      <div class="dish-gallery regions-grid" id="favoritesGrid">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    &copy; 2026 Kain Tayo. All Rights Reserved.
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- External JavaScript -->
+  <script src="../JavaScript/javascript-favorites.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kain Tayo | Filipino Digital Cookbook</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Raleway:300,400,500,700"
+        rel="stylesheet" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="../CSS/css-cookbook.css" />
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="logo">
+            <img src="../Images/logo.png" alt="Logo">
+            <span>Kain Tayo</span>
+        </div>
+
+        <!-- Hamburger Menu Button -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="navbar">
+            <ul>
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="regions.html">Regions</a></li>
+                <li><a href="favorites.html">Favorites</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Landing Section -->
+    <section id="intro" class="intro-section fade-in">
+        <div class="intro-container">
+            <div class="intro-text">
+                <h1>Kain Tayo!</h1>
+                <h2 class="typing subheading">Discover Authentic Filipino Recipes</h2>
+                <a href="regions.html" class="btn">Explore Regions</a>
+            </div>
+            <div class="intro-image">
+                <img src="../Images/philippine-map.png" alt="Filipino Cuisine" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Dishes Section -->
+    <section id="featured" class="fade-in">
+        <h2>Featured Dishes</h2>
+        <div class="dish-gallery">
+
+            <a href="recipe.html?dish=adobo" class="card-link">
+                <div class="card">
+                    <img src="../Images/adobo.jpg" alt="Chicken Adobo" />
+                    <h3>Chicken Adobo</h3>
+                    <p>A classic Filipino dish with soy sauce, vinegar, and garlic marinade.</p>
+                    <span class="region-tag">Luzon</span>
+                </div>
+            </a>
+
+            <a href="recipe.html?dish=lechon" class="card-link">
+                <div class="card">
+                    <img src="../Images/lechon.jpg" alt="Lechon" />
+                    <h3>Lechon</h3>
+                    <p>Crispy roasted pig, a centerpiece at Filipino celebrations.</p>
+                    <span class="region-tag">Visayas</span>
+                </div>
+            </a>
+
+            <a href="recipe.html?dish=lumpia" class="card-link">
+                <div class="card">
+                    <img src="../Images/lumpia.jpg" alt="Lumpia Shanghai" />
+                    <h3>Lumpia Shanghai</h3>
+                    <p>Crispy golden spring rolls filled with seasoned meat and vegetables.</p>
+                    <span class="region-tag">Mindanao</span>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        &copy; 2026 Kain Tayo. All Rights Reserved.
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- External JavaScript -->
+    <script src="../JavaScript/javascript-cookbook.js"></script>
+</body>
+
+</html>
